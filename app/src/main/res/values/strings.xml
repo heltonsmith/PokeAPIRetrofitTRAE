@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">PokeAPIRetrofitTRAE</string>
+    <string name="search_hint">Buscar Pokémon</string>
+    <string name="all_pokemon">Todos</string>
+    <string name="fire_type">Fuego</string>
+    <string name="water_type">Agua</string>
+    <string name="grass_type">Planta</string>
+    <string name="pokemon_details">Detalles del Pokémon</string>
+    <string name="height">Altura: %1$s m</string>
+    <string name="weight">Peso: %1$s kg</string>
+    <string name="types">Tipos:</string>
+    <string name="stats">Estadísticas:</string>
+    <string name="pokemon_image">Pokemon image</string>
+    <string name="pokemon_imagea">Pokemon image</string>
+</resources>

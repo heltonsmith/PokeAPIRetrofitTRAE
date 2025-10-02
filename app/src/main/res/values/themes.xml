@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.PokeAPIRetrofitTRAE" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <!-- Establecer el color de fondo de la ventana -->
+        <item name="android:windowBackground">@color/mi_color_de_fondo_app</item>
+
+        <!-- También puedes definir un color de superficie si tus componentes lo usan -->
+        <!-- <item name="colorSurface">@color/mi_color_de_superficie_app</item> -->
+        <!-- <item name="colorOnSurface">@color/mi_color_texto_sobre_superficie_app</item> -->
+    </style>
+
+
+    <style name="AppSearchViewStyle" parent="Widget.AppCompat.SearchView">
+        <!-- Color del texto ingresado -->
+        <item name="android:textColor">@color/search_view_text_color</item>
+        <!-- Color del texto de sugerencia (queryHint) -->
+        <item name="android:textColorHint">@color/search_view_hint_color</item>
+        <!-- Tinte de los iconos (lupa, 'X', voz si está habilitado) -->
+        <item name="android:tint">@color/search_view_icon_tint</item> <!-- Para iconos de la biblioteca de soporte -->
+        <item name="tint">@color/search_view_icon_tint</item> <!-- Para iconos de Material Components, si aplica -->
+
+        <!-- También puedes intentar cambiar el color de los iconos de esta forma si el tint no funciona para todos -->
+        <item name="searchIcon">@drawable/ic_custom_search</item>
+        <item name="closeIcon">@drawable/ic_clear_search</item>
+        <!-- Donde ic_custom_search_tinted sería tu drawable con el atributo android:tint aplicado dentro del XML del vector -->
+    </style>
+</resources>
